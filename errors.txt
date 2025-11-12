@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/story.rpy", line 650: play requires a file
+    play gunpickup
+                  ^
+
+Ren'Py Version: Ren'Py 7.5.3.22090809
+Fri Oct 24 13:18:04 2025
